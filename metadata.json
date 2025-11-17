@@ -1,0 +1,5 @@
+{
+  "name": "iWeather App",
+  "description": "A simple weather application that provides current and weekly weather forecasts for states in Nigeria. It can use your current location and saves data to local storage for quick access.",
+  "requestFramePermissions": []
+}
